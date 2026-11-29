@@ -26,7 +26,7 @@ concurrency:
 
 jobs:
   darwin:
-    uses: dovel-ai/darwin/.github/workflows/darwin.yml@a01d7a49374ddd515669cda8f52288beb82fe44a
+    uses: dovel-ai/darwin/.github/workflows/darwin.yml@5dbda5c8bd9b53d798ae651bc0f0ce966385de97
     permissions:
       contents: read # Darwin's jobs check out this repository, read-only
       id-token: write # each job proves itself to Darwin; no Darwin secret is stored here
