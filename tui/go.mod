@@ -3,9 +3,9 @@ module github.com/Martian-Engineering/lossless-claw/tui
 go 1.24.5
 
 require (
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/muesli/reflow v0.3.0
 	modernc.org/sqlite v1.46.1
 )
