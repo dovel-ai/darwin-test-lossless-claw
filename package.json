@@ -110,6 +110,7 @@
     "url": "https://github.com/Martian-Engineering/lossless-claw/issues"
   },
   "overrides": {
+    "cross-spawn": "7.1.0",
     "@modelcontextprotocol/sdk": "1.32.0"
   }
 }
