@@ -126,13 +126,15 @@ export function mount(container: HTMLElement, initial: Context) {
 
   function renderMarkdown(target: HTMLElement, source: string) {
     // Narrow HTML allowlist: no images, embedded content, styles, or remote loads.
-    target.replaceChildren(DOMPurify.sanitize(marked.parse(source, { async: false }), {
+    const fragment = DOMPurify.sanitize(marked.parse(source, { async: false }), {
       RETURN_DOM_FRAGMENT: true,
       ALLOWED_TAGS: ["p", "br", "hr", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "li",
         "strong", "em", "del", "blockquote", "pre", "code", "a", "table", "thead", "tbody", "tr", "th", "td"],
       ALLOWED_ATTR: ["href", "title", "start"],
       ALLOW_DATA_ATTR: false,
-    }));
+    });
+    // DOMPurify returns null when the markup cannot be parsed; render nothing in that case.
+    target.replaceChildren(fragment ?? document.createDocumentFragment());
     for (const link of Array.from(target.querySelectorAll("a"))) {
       const href = link.getAttribute("href") ?? "";
       if (!/^(https?:|mailto:)/i.test(href)) link.removeAttribute("href");
