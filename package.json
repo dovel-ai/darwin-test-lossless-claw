@@ -67,7 +67,7 @@
     "@earendil-works/pi-coding-agent": "^1.7.0",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "dompurify": "^3.5.0",
+    "dompurify": "^3.5.1",
     "esbuild": "^0.28.2",
     "marked": "^18.4.0",
     "openclaw": "2026.9.2",
